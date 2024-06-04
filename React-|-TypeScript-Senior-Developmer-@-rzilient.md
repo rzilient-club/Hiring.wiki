@@ -10,8 +10,7 @@ By joining rzilient, managers can gain back the ownership of their iT fleet whil
 
 ## Position Overview
 
-
-We are now looking for React | TypeScript Senior Developer joining our innovative and dynamic tech team! We're a small, agile group of talented developers who thrive on creativity, collaboration, and pushing the boundaries of technology. Our team operates like a close-knit, ragtag squad, taking on challenges with ingenuity and a can-do attitude. If you're looking for an environment that values your expertise and provides opportunities to grow, you'll fit right in with our rad team.
+We are now looking for **React | TypeScript Senior Developer** joining our innovative and dynamic tech team! We're a small, agile group of talented developers who thrive on creativity, collaboration, and pushing the boundaries of technology. Our team operates like a close-knit, ragtag squad, taking on challenges with ingenuity and a can-do attitude. If you're looking for an environment that values your expertise and provides opportunities to grow, you'll fit right in with our rad team.
 
 Team-up with us and join Rzilient on our startup journey as an iT Support Specialist 🙌
 
@@ -19,17 +18,17 @@ You must be eligible to work in the European Union, the Company will not Sponsor
 
 ## Skills
 
-* Extensive experience with React and TypeScript.
-* Strong understanding of JavaScript, HTML, CSS, and modern web development practices.
+* Extensive experience with **React** and **TypeScript**.
+* Strong understanding of **JavaScript** ES6, HTML, CSS, and modern web development practices.
 * Proven experience in building complex web applications.
 * Knowledge of front-end build tools and workflows (Webpack, Babel, NPM/Yarn).
 * Collaborate with cross-functional teams to define, design, and ship new features.
 * Optimize applications for maximum speed and scalability.
 * Write clean, maintainable, and efficient code.
 * Conduct code reviews and provide constructive feedback to peers.
-* Practical experience with Cloud technologies: Preferably AWS Platform, hands-on experience on deploying with Kubernetes would be a plus.
-* Experience with Docker or other containerization technologies.
-* Excellent communicator in English.
+* Practical experience with Cloud technologies: Preferably **AWS** Platform, hands-on experience on deploying with **Kubernetes** would be a plus.
+* Experience with **Docker** or other containerization technologies.
+* Excellent communicator in **English**.
 
 
 ## Being part of rzilient you will
