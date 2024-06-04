@@ -19,25 +19,24 @@ You must be eligible to work in the European Union, the Company will not Sponsor
 
 ## Skills
 
-
-*Extensive experience with React and TypeScript.
-*Strong understanding of JavaScript, HTML, CSS, and modern web development practices.
-*Proven experience in building complex web applications.
-*Knowledge of front-end build tools and workflows (Webpack, Babel, NPM/Yarn).
-*Collaborate with cross-functional teams to define, design, and ship new features.
-*Optimize applications for maximum speed and scalability.
-*Write clean, maintainable, and efficient code.
-*Conduct code reviews and provide constructive feedback to peers.
-*Practical experience with Cloud technologies: Preferably AWS Platform, hands-on experience on deploying with Kubernetes would be a plus.
-*Experience with Docker or other containerization technologies.
-*Excellent communicator in English.
+* Extensive experience with React and TypeScript.
+* Strong understanding of JavaScript, HTML, CSS, and modern web development practices.
+* Proven experience in building complex web applications.
+* Knowledge of front-end build tools and workflows (Webpack, Babel, NPM/Yarn).
+* Collaborate with cross-functional teams to define, design, and ship new features.
+* Optimize applications for maximum speed and scalability.
+* Write clean, maintainable, and efficient code.
+* Conduct code reviews and provide constructive feedback to peers.
+* Practical experience with Cloud technologies: Preferably AWS Platform, hands-on experience on deploying with Kubernetes would be a plus.
+* Experience with Docker or other containerization technologies.
+* Excellent communicator in English.
 
 
 ## Being part of rzilient you will
 
-*Be part of a small, tight-knit, and highly skilled team that acts like a ragtag squad of tech enthusiasts.
-*Working along side our CTO to build and maintain our Open API and back-end systems.
-*Be part of a small, tight-knit, and highly skilled team that acts like a ragtag squad of tech enthusiasts.
-*Flexible working hours and remote work options.
-*Make our technology and our team scale as the business grows.
-*Take part in product-experimentation.
+* Be part of a small, tight-knit, and highly skilled team that acts like a ragtag squad of tech enthusiasts.
+* Working along side our CTO to build and maintain our Open API and back-end systems.
+* Be part of a small, tight-knit, and highly skilled team that acts like a ragtag squad of tech enthusiasts.
+* Flexible working hours and remote work options.
+* Make our technology and our team scale as the business grows.
+* Take part in product-experimentation.
