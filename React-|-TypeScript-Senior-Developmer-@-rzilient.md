@@ -1,6 +1,6 @@
  
 
-## About Rzilient
+## About rzilient
 
 We are on a mission to transform the way companies manage their iT fleet 💻 
 
@@ -10,11 +10,11 @@ By joining rzilient, managers can gain back the ownership of their iT fleet whil
 
 ## Position Overview
 
-We are now looking for **React | TypeScript Senior Developer** joining our innovative and dynamic tech team! We're a small, agile group of talented developers who thrive on creativity, collaboration, and pushing the boundaries of technology. Our team operates like a close-knit, ragtag squad, taking on challenges with ingenuity and a can-do attitude. If you're looking for an environment that values your expertise and provides opportunities to grow, you'll fit right in with our rad team.
+We are now looking for **React | TypeScript Senior Developer** joining our innovative and dynamic tech team! We're a small, agile group of talented developers who thrive on **creativity**, **collaboration**, and pushing the boundaries of technology. Our team operates like a close-knit, ragtag squad, taking on challenges with ingenuity and a **can-do attitude**. If you're looking for an environment that values your expertise and provides opportunities to grow, you'll fit right in with our rad team.
 
 Team-up with us and join rzilient on our startup journey 🙌
 
-You must be eligible to work in the European Union, the Company will not Sponsorship Visas or Work Permits
+You must be eligible to work in the European Union, the Company will **not** Sponsorship Visas or Work Permits
 
 ## Skills
 
