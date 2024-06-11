@@ -1,12 +1,10 @@
- 
+# Join our team as Senior Developer !
 
-## About rzilient
+At RZILIENT, we are pioneering the future of B2B tech solutions, offering a unique Saas platform to deliver integrated IT services tailored to modern businesses. As a rapidly expanding startup, we are on the lookout for an ambitious and talented Head of Sales to join our dynamic sales team. This is not just a job; it’s an opportunity to shape the trajectory of our company’s growth and make a significant impact in the competitive IT market.
 
-We are on a mission to transform the way companies manage their iT fleet 💻 
+## About us
 
-There are so many frictions along the way when a manager wants to equip his teams and coordinate material-related processes in-between parties! It usually takes a lot of time, it’s complex, costly and without saying there are only poor sustainable considerations involved in the process 😭
-
-By joining rzilient, managers can gain back the ownership of their iT fleet while taking their mind out of the fuss that equipment can represent - from sourcing it, distributing it wherever their teams are, maintaining it up until the moment it is recycled ♻️ We are building a one and only platform where all services and solutions are integrated so that we can empower stakeholders positively and cover their needs throughout-the-line. 
+RZILIENT is a fast-growing B2B SaaS startup known for its innovative IT solutions and client-centric approach. We specialize in providing complex but seamlessly integrated IT fleet services across diverse industry verticals and countries. Our success in capturing the SMB market speaks volumes about our dedication to excellence and our commitment to driving tangible results for our +350 clients worldwide.
 
 ## Position Overview
 
