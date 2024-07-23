@@ -37,3 +37,9 @@ You must be eligible to work in the European Union, the Company will **not** Spo
 * Flexible working hours and remote work options.
 * Make our technology and our team scale as the business grows.
 * Take part in product-experimentation.
+
+## Apply now!
+
+If you would like to apply for this job, please send your resume to [tech@rzilient.club](mailto:tech@rzilient.club).
+
+Alternatively, if you would like to book a 30-minute call to discuss the position further, please use this [link](https://meetings.hubspot.com/eduard17).
