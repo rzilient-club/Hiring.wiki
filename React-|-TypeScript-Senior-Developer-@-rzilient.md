@@ -17,6 +17,7 @@ You must be eligible to work in the European Union, the Company will **not** Spo
 ## Skills
 
 * Extensive experience with **React** and **TypeScript**.
+* Strong experience with **Go** is a plus
 * Strong understanding of **JavaScript** ES6, HTML, CSS, and modern web development practices.
 * Proven experience in building complex web applications.
 * Knowledge of front-end build tools and workflows (Webpack, Babel, NPM/Yarn).
