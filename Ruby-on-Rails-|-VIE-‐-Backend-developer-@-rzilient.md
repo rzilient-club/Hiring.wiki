@@ -8,7 +8,7 @@ At **RZILIENT**, we’re reshaping the future of IT management with our all-in-o
 
 ## 🧠 About us
 
-**RZILIENT** is a fast-growing B2B SaaS startup that simplifies IT for modern companies. Our platform powers automated IT onboarding, secure device monitoring, remote fleet control, and more—all in a sleek, user-friendly interface. With 350+ clients across Europe, we’re scaling fast and tackling real-world IT challenges every day.
+**rzilient** is a fast-growing B2B SaaS startup that simplifies IT for modern companies. Our platform powers automated IT onboarding, secure device monitoring, remote fleet control, and more—all in a sleek, user-friendly interface. With 350+ clients across Europe, we’re scaling fast and tackling real-world IT challenges every day.
 
 ---
 
