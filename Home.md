@@ -10,7 +10,7 @@ Whether you’re a seasoned engineer, a rising intern, or a tech enthusiast look
 
 ### 🧑‍💻 Engineering
 - [VIE – Ruby on Rails Backend Developer](https://github.com/rzilient-club/Hiring/wiki/Ruby-on-Rails-%7C-VIE-%E2%80%90-Backend-developer-@-rzilient)
-- [React | TypeScript Senior Developer @ rzilient](https://github.com/rzilient-club/Hiring/wiki/React-%7C-TypeScript-Senior-Developer-@-rzilient)
+- ~~[React | TypeScript Senior Developer @ rzilient](https://github.com/rzilient-club/Hiring/wiki/React-%7C-TypeScript-Senior-Developer-@-rzilient)~~ `📌 CLOSED`
 
 ---
 
