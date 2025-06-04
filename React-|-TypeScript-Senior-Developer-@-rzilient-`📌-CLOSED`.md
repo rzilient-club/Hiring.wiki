@@ -1,4 +1,4 @@
-> `📌 This position has been filled`  
+`📌 This position has been filled`  
 ## Join our team as Senior Developer!
 
 At RZILIENT, we are pioneering the future of B2B tech solutions, offering a unique Saas platform to deliver integrated IT services tailored to modern businesses. As a rapidly expanding startup, we are on the lookout for an ambitious and talented Head of Sales to join our dynamic sales team. This is not just a job; it’s an opportunity to shape the trajectory of our company’s growth and make a significant impact in the competitive IT market.
