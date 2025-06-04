@@ -38,5 +38,3 @@ Make sure you meet the eligibility criteria:
 ➡️ [Learn more](https://mon-vie-via.businessfrance.fr/)
 
 ---
-
-Feel free to reach out if you have questions. We're always happy to meet curious, driven people. 🤘
