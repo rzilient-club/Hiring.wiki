@@ -1,6 +1,6 @@
-# 👋 Welcome to RZILIENT's Hiring Wiki
+# 👋 Welcome to rzilient's Hiring Wiki
 
-We’re glad you're here! This is the central place for all our current job openings and internship opportunities at **RZILIENT**.
+We’re glad you're here! This is the central place for all our current job openings and internship opportunities at **rzilient**.
 
 Whether you’re a seasoned engineer, a rising intern, or a tech enthusiast looking to join a fast-growing SaaS startup—we’ve got something for you. 🚀
 
@@ -9,17 +9,14 @@ Whether you’re a seasoned engineer, a rising intern, or a tech enthusiast look
 ## 📂 Open Positions
 
 ### 🧑‍💻 Engineering
-- [VIE – Ruby on Rails Backend Developer](https://github.com/rzilient-club/hiring/wiki/VIE-–-Ruby-on-Rails-Backend-Developer)
-- [Senior Developer – React & TypeScript](https://github.com/rzilient-club/hiring/wiki/Senior-Developer-–-React-&-TypeScript)
-
-### 📈 Sales & Growth
-- [Head of Sales (B2B SaaS)](https://github.com/rzilient-club/hiring/wiki/Head-of-Sales-–-B2B-SaaS)
+- [VIE – Ruby on Rails Backend Developer](https://github.com/rzilient-club/Hiring/wiki/Ruby-on-Rails-%7C-VIE-%E2%80%90-Backend-developer-@-rzilient)
+- [React | TypeScript Senior Developer @ rzilient](https://github.com/rzilient-club/Hiring/wiki/React-%7C-TypeScript-Senior-Developer-@-rzilient)
 
 ---
 
-## 🌍 About RZILIENT
+## 🌍 About rzilient
 
-**RZILIENT** is a B2B SaaS platform reinventing IT management for distributed teams.  
+**rzilient** is a B2B SaaS platform reinventing IT management for distributed teams.  
 We automate onboarding, secure device fleets, and bring visibility to IT operations—all with a focus on simplicity, speed, and sustainability.
 
 We’re a remote-first, async-friendly team with a strong European presence.
